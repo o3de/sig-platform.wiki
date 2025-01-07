@@ -82,7 +82,7 @@ cd o3de-extras 
 git remote add XR ../gallifrey-XR   
 git remote add OpenXRTest ../gallifrey-OpenXRTest   
 git remote add OpenXRVk ../gallifrey-OpenXRVk   
-git remote update git switch -C <your merge branch>   
+git remote update git switch -C \<your merge branch\>   
 git merge --allow-unrelated-histories XR/main   
 git merge --allow-unrelated-histories OpenXRTest/main   
 git merge --allow-unrelated-histories OpenXRVk/main
