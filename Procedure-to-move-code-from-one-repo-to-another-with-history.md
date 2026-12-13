@@ -1,6 +1,6 @@
 ### This page will serve as a guide as how to move an o3de object with history from a subdir of one repo to another repo.
 
-This is the procedure we will use to move gems (and other objects) out of the o3de/o3de to o3de/o3de-etras.
+This is the procedure we will use to move gems (and other objects) out of the o3de/o3de to o3de/o3de-extras.
 
 This method was tested on the aws-lumberyard/gallifrey repo which hosts the xr gems and project.
 
